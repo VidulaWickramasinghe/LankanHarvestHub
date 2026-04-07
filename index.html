@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LankanHarvest Hub | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ================= HEADER (ALL PAGES) ================= -->
+<header class="site-header">
+  <div class="header-container">
+    <a class="brand-left" href="index.html" aria-label="Go to Home">
+      <img class="brand-logo" src="images/logo-mark.svg" alt="LankanHarvest Hub Logo" />
+    </a>
+
+    <a class="brand-center" href="index.html" aria-label="Go to Home">
+      LankanHarvest Hub
+    </a>
+
+    <nav class="nav-area" aria-label="Primary">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="products.html">Harvest</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO (FULL WINDOW + SLIDER) ================= -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-slider" data-hero-slider>
+    <img class="hero-slide is-active" src="images/slide1.jpg" alt="Hero slide 1" />
+    <img class="hero-slide" src="images/slide2.jpg" alt="Hero slide 2" />
+    <img class="hero-slide" src="images/slide3.jpg" alt="Hero slide 3" />
+    <img class="hero-slide" src="images/slide4.jpg" alt="Hero slide 4" />
+
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content container">
+      <p class="hero-pill">Fresh Harvests Available Now: 2025 Season</p>
+
+      <h1 class="hero-title">
+        Sri Lanka's Finest<br />
+        <span>Harvest to the World</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Connecting local farmers with global markets. We ensure the highest quality
+        Ceylon tea, spices, and organic produce reach your doorstep with improved logistics.
+      </p>
+
+      <div class="hero-actions">
+        <a href="products.html" class="btn btn-primary">Explore Products →</a>
+        <a href="contact.html" class="btn btn-secondary">Partner With Us</a>
+      </div>
+    </div>
+
+    <div class="hero-dots" role="tablist" aria-label="Hero slides">
+      <button class="dot is-active" type="button" aria-label="Slide 1" data-hero-dot="0"></button>
+      <button class="dot" type="button" aria-label="Slide 2" data-hero-dot="1"></button>
+      <button class="dot" type="button" aria-label="Slide 3" data-hero-dot="2"></button>
+      <button class="dot" type="button" aria-label="Slide 4" data-hero-dot="3"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONNECTING FARMERS ================= -->
+<section class="section">
+  <div class="container grid-2 align-center">
+    <div class="media-card">
+      <img src="images/farmers-connection.jpg" alt="Connecting Farmers and Buyers" />
+    </div>
+
+    <div>
+      <h2 class="section-heading">Connecting Farmers & Buyers</h2>
+      <p class="lead">
+        LankanHarvest Hub bridges Sri Lankan farmers with Australian buyers,
+        helping farmers list their harvest ahead of season while giving buyers
+        transparent access to quality produce.
+      </p>
+
+      <div class="mini-points">
+        <div class="mini-point">
+          <i class="fa-solid fa-handshake-angle"></i>
+          <span>Direct farmer-to-buyer inquiries</span>
+        </div>
+
+        <!-- ✅ FIX #1: add missing icon here -->
+        <div class="mini-point">
+          <i class="fa-solid fa-file-shield"></i>
+          <span>Export-ready guidance & support</span>
+        </div>
+
+        <div class="mini-point">
+          <i class="fa-solid fa-leaf"></i>
+          <span>Sustainability-first sourcing</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UPCOMING HARVEST (8 PRODUCTS) ================= -->
+<section class="section section-soft">
+  <div class="container">
+    <h2 class="section-title">Upcoming Harvest</h2>
+
+    <div class="grid-4 products-grid">
+      <!-- 8 products -->
+      <article class="product-card" data-product
+        data-code="LH-001" data-name="Organic Bananas" data-category="Fruits" data-region="Southern Province"
+        data-harvest="Feb–Mar" data-qty="1,000 kg"
+        data-notes="Bulk supply. Temperature handling recommended."
+        data-img="images/product-1.jpg">
+        <img src="images/product-1.jpg" alt="Organic Bananas" />
+        <div class="product-meta">
+          <h3>Organic Bananas</h3>
+          <p class="code">Item Code: LH-001</p>
+        </div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <article class="product-card" data-product
+        data-code="LH-002" data-name="Ceylon Cinnamon" data-category="Spices" data-region="Central Province"
+        data-harvest="Aug" data-qty="350 kg"
+        data-notes="True Ceylon cinnamon sticks. Export grade."
+        data-img="images/product-2.jpg">
+        <img src="images/product-2.jpg" alt="Ceylon Cinnamon" />
+        <div class="product-meta">
+          <h3>Ceylon Cinnamon</h3>
+          <p class="code">Item Code: LH-002</p>
+        </div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <article class="product-card" data-product
+        data-code="LH-003" data-name="Fresh Mangoes" data-category="Fruits" data-region="Northern Province"
+        data-harvest="Jun" data-qty="800 kg"
+        data-notes="Sweet varieties. Packed for export."
+        data-img="images/product-3.jpg">
+        <img src="images/product-3.jpg" alt="Fresh Mangoes" />
+        <div class="product-meta">
+          <h3>Fresh Mangoes</h3>
+          <p class="code">Item Code: LH-003</p>
+        </div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <article class="product-card" data-product
+        data-code="LH-004" data-name="Organic Coconut" data-category="Fruits" data-region="Western Province"
+        data-harvest="Year-round" data-qty="2,000 pcs"
+        data-notes="Husked export coconuts. Consistent supply."
+        data-img="images/product-4.jpg">
+        <img src="images/product-4.jpg" alt="Organic Coconut" />
+        <div class="product-meta">
+          <h3>Organic Coconut</h3>
+          <p class="code">Item Code: LH-004</p>
+        </div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <article class="product-card" data-product
+        data-code="LH-005" data-name="Green Chillies" data-category="Vegetables" data-region="Central Province"
+        data-harvest="Oct" data-qty="500 kg"
+        data-notes="Hot & fresh. Cold chain recommended."
+        data-img="images/product-5.jpg">
+        <img src="images/product-5.jpg" alt="Green Chillies" />
+        <div class="product-meta">
+          <h3>Green Chillies</h3>
+          <p class="code">Item Code: LH-005</p>
+        </div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <article class="product-card" data-product
+        data-code="LH-006" data-name="Pineapple" data-category="Fruits" data-region="Southern Province"
+        data-harvest="Nov" data-qty="900 kg"
+        data-notes="Sweet export grade. Uniform sizing."
+        data-img="images/product-6.jpg">
+        <img src="images/product-6.jpg" alt="Pineapple" />
+        <div class="product-meta">
+          <h3>Pineapple</h3>
+          <p class="code">Item Code: LH-006</p>
+        </div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <article class="product-card" data-product
+        data-code="LH-007" data-name="Tea Leaves" data-category="Tea" data-region="Uva Province"
+        data-harvest="Dec" data-qty="600 kg"
+        data-notes="Premium black tea leaves. Buyer-ready batches."
+        data-img="images/product-7.jpg">
+        <img src="images/product-7.jpg" alt="Tea Leaves" />
+        <div class="product-meta">
+          <h3>Tea Leaves</h3>
+          <p class="code">Item Code: LH-007</p>
+        </div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <article class="product-card" data-product
+        data-code="LH-008" data-name="Peppercorn" data-category="Spices" data-region="Sabaragamuwa"
+        data-harvest="Sep" data-qty="250 kg"
+        data-notes="Bold Sri Lankan pepper. Dried and graded."
+        data-img="images/product-8.jpg">
+        <img src="images/product-8.jpg" alt="Peppercorn" />
+        <div class="product-meta">
+          <h3>Peppercorn</h3>
+          <p class="code">Item Code: LH-008</p>
+        </div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+    </div>
+
+    <div class="center-actions">
+      <a href="products.html" class="btn btn-primary">More Explore</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPORT PROCESS (3 COL) ================= -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Export Process Overview</h2>
+
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="process-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+        <h3>Pre-list & Verify</h3>
+        <p>Confirm crop details, estimated dates, and basic quality readiness.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-icon"><i class="fa-solid fa-box-open"></i></div>
+        <h3>Pack & Document</h3>
+        <p>Packaging guidance, labeling, and export documentation checklist.</p>
+      </div>
+
+      <div class="process-card">
+        <div class="process-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>Ship & Support</h3>
+        <p>Delivery planning and communication support after inquiry confirmation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ FIX #2: ADD DATA & SUCCESS AFTER EXPORT PROCESS -->
+<section class="section section-soft">
+  <div class="container">
+    <h2 class="section-title">Data & Success</h2>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>25%+</h3>
+        <h4>Increase in Income</h4>
+        <p>Average raise in earnings for farmers using our platform.</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>500+</h3>
+        <h4>Ton Exported</h4>
+        <p>Total volume of sustainable produce moved globally.</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>12</h3>
+        <h4>Countries</h4>
+        <p>International reach for farmer-to-buyer connections.</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>0</h3>
+        <h4>Middle Man</h4>
+        <p>Direct trade mission: transparent pricing & communication.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRODUCT MODAL (HOME + HARVEST) ================= -->
+<div class="modal" id="productModal" aria-hidden="true">
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" data-modal-close aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <div class="modal-grid">
+      <div class="modal-image">
+        <img id="modalImg" src="" alt="" />
+      </div>
+
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+
+        <div class="modal-details">
+          <div class="detail-row"><span class="k">Item Code</span><span class="v" id="modalCode"></span></div>
+          <div class="detail-row"><span class="k">Region</span><span class="v" id="modalRegion"></span></div>
+          <div class="detail-row"><span class="k">Availability</span><span class="v" id="modalHarvest"></span></div>
+          <div class="detail-row"><span class="k">Estimated Quantity</span><span class="v" id="modalQty"></span></div>
+          <div class="detail-row"><span class="k">Notes</span><span class="v" id="modalNotes"></span></div>
+        </div>
+
+        <div class="modal-actions">
+          <a class="btn btn-primary" id="modalInquiryBtn" href="contact.html#inquiry">Inquiry Now</a>
+          <button class="btn btn-secondary" type="button" data-modal-close>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= FOOTER (ALL PAGES) ================= -->
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <a class="footer-brand" href="index.html" aria-label="Go to Home">
+        <img src="images/logo-mark.svg" alt="LankanHarvest Hub Logo" />
+        <span>LankanHarvest Hub</span>
+      </a>
+
+      <p class="footer-desc">
+        Bringing the finest harvest of Sri Lanka to Australia
+      </p>
+
+      <div class="footer-copy">
+        © 2025 LankanHarvest Hub · Privacy Policy · Terms &amp; Conditions
+      </div>
+    </div>
+
+    <div class="footer-col footer-mid">
+      <h4>Explore</h4>
+      <div class="footer-links">
+        <a href="about.html">About Us</a>
+        <a href="products.html">Harvest</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-social" aria-label="Social media">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Truecaller"><i class="fa-solid fa-phone"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Send Harvest Hub</h4>
+      <form class="footer-form">
+        <input type="email" placeholder="Company Email" required />
+        <textarea rows="3" placeholder="Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

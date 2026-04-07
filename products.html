@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LankanHarvest Hub | Harvest</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-container">
+    <a class="brand-left" href="index.html" aria-label="Go to Home">
+      <img class="brand-logo" src="images/logo-mark.svg" alt="LankanHarvest Hub Logo" />
+    </a>
+    <a class="brand-center" href="index.html" aria-label="Go to Home">LankanHarvest Hub</a>
+    <nav class="nav-area" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a class="active" href="products.html">Harvest</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h1 class="section-title">Available Harvest</h1>
+
+    <div class="filter-bar" data-filter-bar>
+      <div class="filter-item">
+        <label for="filterCategory">Category</label>
+        <select id="filterCategory">
+          <option value="All">All</option>
+          <option value="Fruits">Fruits</option>
+          <option value="Vegetables">Vegetables</option>
+          <option value="Spices">Spices</option>
+          <option value="Tea">Tea</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <label for="filterRegion">Region</label>
+        <select id="filterRegion">
+          <option value="All">All</option>
+          <option value="Central Province">Central Province</option>
+          <option value="Southern Province">Southern Province</option>
+          <option value="Northern Province">Northern Province</option>
+          <option value="Western Province">Western Province</option>
+          <option value="Uva Province">Uva Province</option>
+          <option value="Sabaragamuwa">Sabaragamuwa</option>
+        </select>
+      </div>
+
+      <div class="filter-item">
+        <label for="filterWindow">Harvest Window</label>
+        <select id="filterWindow">
+          <option value="All">Any Time</option>
+          <option value="Next 30 Days">Next 30 Days</option>
+          <option value="Next 60 Days">Next 60 Days</option>
+        </select>
+      </div>
+
+      <div class="filter-actions">
+        <button class="btn btn-primary btn-small" type="button" data-filter-apply>Apply</button>
+        <button class="btn btn-secondary btn-small" type="button" data-filter-reset>Reset</button>
+      </div>
+    </div>
+
+    <div class="grid-4 products-grid" style="margin-top:26px;" data-products-grid>
+      
+      <!-- 1 -->
+      <article class="product-card" data-product
+        data-code="LH-001" data-name="Organic Bananas" data-category="Fruits" data-region="Southern Province"
+        data-harvest="Feb–Mar" data-qty="1,000 kg"
+        data-notes="Bulk supply. Temperature handling recommended."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-1.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-1.jpg" alt="Organic Bananas" />
+        <div class="product-meta"><h3>Organic Bananas</h3><p class="code">Item Code: LH-001</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 2 -->
+      <article class="product-card" data-product
+        data-code="LH-002" data-name="Ceylon Cinnamon" data-category="Spices" data-region="Central Province"
+        data-harvest="Aug" data-qty="350 kg"
+        data-notes="True Ceylon cinnamon sticks. Export grade."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-2.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-2.jpg" alt="Ceylon Cinnamon" />
+        <div class="product-meta"><h3>Ceylon Cinnamon</h3><p class="code">Item Code: LH-002</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 3 -->
+      <article class="product-card" data-product
+        data-code="LH-003" data-name="Fresh Mangoes" data-category="Fruits" data-region="Northern Province"
+        data-harvest="Jun" data-qty="800 kg"
+        data-notes="Sweet varieties. Packed for export."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-3.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-3.jpg" alt="Fresh Mangoes" />
+        <div class="product-meta"><h3>Fresh Mangoes</h3><p class="code">Item Code: LH-003</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 4 -->
+      <article class="product-card" data-product
+        data-code="LH-004" data-name="Organic Coconut" data-category="Fruits" data-region="Western Province"
+        data-harvest="Year-round" data-qty="2,000 pcs"
+        data-notes="Husked export coconuts. Consistent supply."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-4.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-4.jpg" alt="Organic Coconut" />
+        <div class="product-meta"><h3>Organic Coconut</h3><p class="code">Item Code: LH-004</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 5 -->
+      <article class="product-card" data-product
+        data-code="LH-005" data-name="Green Chillies" data-category="Vegetables" data-region="Central Province"
+        data-harvest="Oct" data-qty="500 kg"
+        data-notes="Hot & fresh. Cold chain recommended."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-5.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-5.jpg" alt="Green Chillies" />
+        <div class="product-meta"><h3>Green Chillies</h3><p class="code">Item Code: LH-005</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 6 -->
+      <article class="product-card" data-product
+        data-code="LH-006" data-name="Pineapple" data-category="Fruits" data-region="Southern Province"
+        data-harvest="Nov" data-qty="900 kg"
+        data-notes="Sweet export grade. Uniform sizing."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-6.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-6.jpg" alt="Pineapple" />
+        <div class="product-meta"><h3>Pineapple</h3><p class="code">Item Code: LH-006</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 7 -->
+      <article class="product-card" data-product
+        data-code="LH-007" data-name="Tea Leaves" data-category="Tea" data-region="Uva Province"
+        data-harvest="Dec" data-qty="600 kg"
+        data-notes="Premium black tea leaves. Buyer-ready batches."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-7.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-7.jpg" alt="Tea Leaves" />
+        <div class="product-meta"><h3>Tea Leaves</h3><p class="code">Item Code: LH-007</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 8 -->
+      <article class="product-card" data-product
+        data-code="LH-008" data-name="Peppercorn" data-category="Spices" data-region="Sabaragamuwa"
+        data-harvest="Sep" data-qty="250 kg"
+        data-notes="Bold Sri Lankan pepper. Dried and graded."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-8.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-8.jpg" alt="Peppercorn" />
+        <div class="product-meta"><h3>Peppercorn</h3><p class="code">Item Code: LH-008</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 9 -->
+      <article class="product-card" data-product
+        data-code="LH-009" data-name="Jackfruit" data-category="Fruits" data-region="Western Province"
+        data-harvest="Jul" data-qty="700 kg"
+        data-notes="Export-ready. Sliced option available."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-9.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-9.jpg" alt="Jackfruit" />
+        <div class="product-meta"><h3>Jackfruit</h3><p class="code">Item Code: LH-009</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 10 -->
+      <article class="product-card" data-product
+        data-code="LH-010" data-name="Turmeric" data-category="Spices" data-region="Central Province"
+        data-harvest="Aug–Sep" data-qty="300 kg"
+        data-notes="Dried turmeric. Cleaned and packed."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-10.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-10.jpg" alt="Turmeric" />
+        <div class="product-meta"><h3>Turmeric</h3><p class="code">Item Code: LH-010</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 11 -->
+      <article class="product-card" data-product
+        data-code="LH-011" data-name="Red Onions" data-category="Vegetables" data-region="Northern Province"
+        data-harvest="May" data-qty="1,200 kg"
+        data-notes="Bulk export supply. Graded sizes."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-11.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-11.jpg" alt="Red Onions" />
+        <div class="product-meta"><h3>Red Onions</h3><p class="code">Item Code: LH-011</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 12 -->
+      <article class="product-card" data-product
+        data-code="LH-012" data-name="Papaya" data-category="Fruits" data-region="Southern Province"
+        data-harvest="Jun–Jul" data-qty="650 kg"
+        data-notes="Sweet papaya. Export packaging ready."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-12.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-12.jpg" alt="Papaya" />
+        <div class="product-meta"><h3>Papaya</h3><p class="code">Item Code: LH-012</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 13 -->
+      <article class="product-card" data-product
+        data-code="LH-013" data-name="Okra" data-category="Vegetables" data-region="Western Province"
+        data-harvest="Apr" data-qty="400 kg"
+        data-notes="Fresh okra. Quick turnaround available."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-13.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-13.jpg" alt="Okra" />
+        <div class="product-meta"><h3>Okra</h3><p class="code">Item Code: LH-013</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 14 -->
+      <article class="product-card" data-product
+        data-code="LH-014" data-name="Ginger" data-category="Spices" data-region="Central Province"
+        data-harvest="Sep–Oct" data-qty="320 kg"
+        data-notes="Fresh ginger. Export-ready cleaning."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-14.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-14.jpg" alt="Ginger" />
+        <div class="product-meta"><h3>Ginger</h3><p class="code">Item Code: LH-014</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 15 -->
+      <article class="product-card" data-product
+        data-code="LH-015" data-name="Carrots" data-category="Vegetables" data-region="Central Province"
+        data-harvest="Mar" data-qty="900 kg"
+        data-notes="Graded carrots. Cold-chain recommended."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-15.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-15.jpg" alt="Carrots" />
+        <div class="product-meta"><h3>Carrots</h3><p class="code">Item Code: LH-015</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+
+      <!-- 16 -->
+      <article class="product-card" data-product
+        data-code="LH-016" data-name="Cloves" data-category="Spices" data-region="Sabaragamuwa"
+        data-harvest="Dec" data-qty="180 kg"
+        data-notes="Aromatic cloves. Dried and sorted."
+        data-img="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-16.jpg">
+        <img src="/Users/wichelashford/Documents/LankanHarvest _Hub/images/product-16.jpg" alt="Cloves" />
+        <div class="product-meta"><h3>Cloves</h3><p class="code">Item Code: LH-016</p></div>
+        <button class="quick-look" type="button">Quick Look</button>
+      </article>
+    </div>
+  </div>
+</section>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container">
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-row">
+      <span class="cert-pill">GlobalGAP</span>
+      <span class="cert-pill">USDA Organic</span>
+      <span class="cert-pill">Fair Trade</span>
+      <span class="cert-pill">ISO 22000</span>
+      <span class="cert-pill">Rainforest Alliance</span>
+      <span class="cert-pill">Phytosanitary Certificate</span>
+      <span class="cert-pill">Organic Goods</span>
+      <span class="cert-pill">ACO Certification</span>
+    </div>
+  </div>
+</section>
+
+<!-- ✅ FIX #4: Newsletter slider (3 slides) -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">LankanHarvest Hub Newsletters</h2>
+
+    <div class="newsletter-wrap" data-newsletters>
+      <button class="newsletter-nav left" type="button" aria-label="Previous newsletter" data-news-prev>
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="newsletter-nav right" type="button" aria-label="Next newsletter" data-news-next>
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <div class="newsletter-track" data-news-track>
+        <!-- Slide 1 -->
+        <article class="newsletter-slide is-active" data-news-slide
+          data-news-title="May 2025 Export Update"
+          data-news-full="This month we introduced streamlined packing guidance for fresh fruits and spices. Buyers now receive improved batch notes and clear availability windows. We also expanded cold-chain partner support for faster shipping."
+          data-news-img="images/news-1.jpg">
+          <div class="newsletter-grid">
+            <div class="newsletter-text">
+              <h3>May 2025 Export Update</h3>
+              <p>
+                Streamlined packaging guidance and improved shipping support for export-ready harvests.
+              </p>
+              <button class="btn btn-primary btn-small" type="button" data-news-read>Read More</button>
+            </div>
+            <div class="newsletter-image">
+              <img src="images/news-1.jpg" alt="Newsletter image 1">
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="newsletter-slide" data-news-slide
+          data-news-title="June 2025 Quality Checks"
+          data-news-full="We added clearer quality checkpoints for produce listings: grading notes, temperature guidance, and packaging recommendations. This helps reduce inquiry time and improves buyer confidence."
+          data-news-img="images/news-2.jpg">
+          <div class="newsletter-grid">
+            <div class="newsletter-text">
+              <h3>June 2025 Quality Checks</h3>
+              <p>
+                New quality checkpoints and documentation tips for smoother buyer decisions.
+              </p>
+              <button class="btn btn-primary btn-small" type="button" data-news-read>Read More</button>
+            </div>
+            <div class="newsletter-image">
+              <img src="images/news-2.jpg" alt="Newsletter image 2">
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="newsletter-slide" data-news-slide
+          data-news-title="July 2025 Harvest Forecast"
+          data-news-full="The July forecast highlights strong availability for bananas, mangoes, tea leaves, and cinnamon. We encourage buyers to submit early inquiries with item codes to reserve planned quantities."
+          data-news-img="images/news-3.jpg">
+          <div class="newsletter-grid">
+            <div class="newsletter-text">
+              <h3>July 2025 Harvest Forecast</h3>
+              <p>
+                Strong availability expected — submit early inquiries to secure planned quantities.
+              </p>
+              <button class="btn btn-primary btn-small" type="button" data-news-read>Read More</button>
+            </div>
+            <div class="newsletter-image">
+              <img src="images/news-3.jpg" alt="Newsletter image 3">
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter Modal -->
+<div class="modal" id="newsletterModal" aria-hidden="true">
+  <div class="modal-dialog modal-narrow" role="dialog" aria-modal="true" aria-labelledby="newsletterTitle">
+    <button class="modal-close" type="button" data-news-close aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <div class="newsletter-modal-body">
+      <img id="newsletterImg" src="" alt="Newsletter image" />
+      <h3 id="newsletterTitle"></h3>
+      <p id="newsletterFull"></p>
+    </div>
+  </div>
+</div>
+
+<!-- Product Modal (kept) -->
+<div class="modal" id="productModal" aria-hidden="true">
+  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" data-modal-close aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <div class="modal-grid">
+      <div class="modal-image">
+        <img id="modalImg" src="" alt="" />
+      </div>
+
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+
+        <div class="modal-details">
+          <div class="detail-row"><span class="k">Item Code</span><span class="v" id="modalCode"></span></div>
+          <div class="detail-row"><span class="k">Crop</span><span class="v" id="modalName"></span></div>
+          <div class="detail-row"><span class="k">Region</span><span class="v" id="modalRegion"></span></div>
+          <div class="detail-row"><span class="k">Availability</span><span class="v" id="modalHarvest"></span></div>
+          <div class="detail-row"><span class="k">Estimated Quantity</span><span class="v" id="modalQty"></span></div>
+          <div class="detail-row"><span class="k">Notes</span><span class="v" id="modalNotes"></span></div>
+        </div>
+
+        <div class="modal-actions">
+          <a class="btn btn-primary" id="modalInquiryBtn" href="contact.html#inquiry">Inquiry Now</a>
+          <button class="btn btn-secondary" type="button" data-modal-close>Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <a class="footer-brand" href="index.html" aria-label="Go to Home">
+        <img src="images/logo-mark.svg" alt="LankanHarvest Hub Logo" />
+        <span>LankanHarvest Hub</span>
+      </a>
+      <p class="footer-desc">Bringing the finest harvest of Sri Lanka to Australia</p>
+      <div class="footer-copy">© 2025 LankanHarvest Hub · Privacy Policy · Terms &amp; Conditions</div>
+    </div>
+
+    <div class="footer-col footer-mid">
+      <h4>Explore</h4>
+      <div class="footer-links">
+        <a href="about.html">About Us</a>
+        <a href="products.html">Harvest</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-social" aria-label="Social media">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="Truecaller"><i class="fa-solid fa-phone"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Send Harvest Hub</h4>
+      <form class="footer-form">
+        <input type="email" placeholder="Company Email" required />
+        <textarea rows="3" placeholder="Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
+
